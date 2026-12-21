@@ -22,7 +22,11 @@ function buildMessage(d: Data, preview: boolean) {
   const notes = d.notes.trim() || (preview ? "Quero clarear os dentes e tenho sensibilidade." : "");
   const unit = UNITS.find((u) => u.id === d.unit)?.name ?? "";
   const interest =
-    d.treatment === "Ainda não sei" ? "conhecer as opções de tratamento" : `uma avaliação de ${d.treatment.toLowerCase()}`;
+    d.treatment === "Ainda não sei"
+      ? "conhecer as opções de tratamento"
+      : d.treatment === "Consulta inicial"
+        ? "agendar uma consulta inicial"
+        : `uma consulta de ${d.treatment.toLowerCase()}`;
 
   let msg = `Olá, Dr. Weslley! Me chamo ${name}${phone ? `, meu WhatsApp é ${phone}` : ""}. Gostaria de ${interest} na unidade de ${unit}, no período da ${d.period.toLowerCase()}.`;
   if (notes) msg += ` ${notes}`;

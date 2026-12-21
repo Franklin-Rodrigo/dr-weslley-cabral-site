@@ -5,7 +5,7 @@ import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/
 import { MessageCircle } from "lucide-react";
 import { WHATSAPP } from "@/lib/content";
 
-const href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma avaliação.")}`;
+const href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma consulta.")}`;
 
 /** Botão fixo de WhatsApp: aparece depois que a pessoa sai da abertura. */
 export function WhatsAppFloat() {

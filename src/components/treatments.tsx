@@ -11,11 +11,11 @@ const ICONS: Record<string, LucideIcon> = {
   "Reabilitação oral": Smile,
   "Lentes e facetas": Gem,
   "Limpeza e prevenção": ShieldCheck,
-  "Avaliação inicial": ClipboardCheck,
+  "Consulta inicial": ClipboardCheck,
 };
 
 /** Tratamento em destaque no mosaico: é por onde todo paciente começa. */
-const FEATURED = "Avaliação inicial";
+const FEATURED = "Consulta inicial";
 
 // numeração na ordem em que os cards aparecem: o destaque é o 01
 const num = (n: number) => String(n).padStart(2, "0");
@@ -33,7 +33,7 @@ export function Treatments() {
             <SectionTitle>Cuidado completo para o seu sorriso</SectionTitle>
           </div>
           <p className="max-w-[380px] text-muted">
-            Cada tratamento começa com uma avaliação e um plano pensado para o seu caso.
+            Cada tratamento começa com uma consulta e um plano pensado para o seu caso.
           </p>
         </Reveal>
 
@@ -70,7 +70,7 @@ export function Treatments() {
                   pensado para o seu caso, explicado etapa por etapa.
                 </p>
                 <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-4 pt-8">
-                  <ButtonLink href={BOOKING_HREF}>Agendar avaliação</ButtonLink>
+                  <ButtonLink href={BOOKING_HREF}>Agendar consulta</ButtonLink>
                   <a
                     href="#resultados"
                     className="inline-flex items-center gap-2 text-sm font-semibold text-gold transition-colors hover:text-foreground"
@@ -106,7 +106,7 @@ export function Treatments() {
                   <h3 className="mb-3 font-serif text-[1.65rem] leading-tight font-medium">{t.title}</h3>
                   <p className="text-muted">{t.text}</p>
                   <span className="mt-auto inline-flex items-center gap-2 pt-7 text-sm font-semibold text-gold">
-                    Quero uma avaliação
+                    Quero uma consulta
                     <ArrowRight size={18} aria-hidden className="transition-transform duration-300 group-hover:translate-x-1.5" />
                   </span>
                 </a>

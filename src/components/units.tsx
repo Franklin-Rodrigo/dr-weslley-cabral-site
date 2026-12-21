@@ -18,7 +18,7 @@ const PHOTOS: Record<string, { src: StaticImageData; alt: string }> = {
   },
 };
 
-const greeting = encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma avaliação.");
+const greeting = encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma consulta.");
 const mapsLink = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 const mapsEmbed = (q: string) => `https://www.google.com/maps?q=${encodeURIComponent(q)}&hl=pt-BR&z=16&output=embed`;
 

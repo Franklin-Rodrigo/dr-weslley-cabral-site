@@ -6,7 +6,7 @@ import retrato from "@/assets/dr-weslley.webp";
 import { ButtonLink, Container } from "./ui";
 import { Reveal } from "./reveal";
 
-const whatsappHref = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma avaliação.")}`;
+const whatsappHref = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Olá, Dr. Weslley! Gostaria de agendar uma consulta.")}`;
 
 export function FinalCta() {
   return (
@@ -23,7 +23,7 @@ export function FinalCta() {
         <Reveal className="py-20 lg:py-28">
           <p className="mb-5 flex items-center gap-3 text-xs font-semibold tracking-[0.15em] uppercase">
             <span aria-hidden className="h-px w-8 bg-gold-foreground" />
-            Agende sua avaliação
+            Agende sua consulta
           </p>
           <h2 className="mb-6 max-w-[680px] font-serif text-[clamp(2.3rem,4.8vw,4.2rem)] leading-[1.05] font-medium text-balance">
             Pronto para o sorriso que você merece?

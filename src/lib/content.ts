@@ -84,7 +84,7 @@ export const TREATMENTS = [
   { title: "Reabilitação oral", text: "Seu sorriso devolvido por completo: função, conforto e estética." },
   { title: "Lentes e facetas", text: "Ajuste de formato, cor e proporção para um sorriso harmônico." },
   { title: "Limpeza e prevenção", text: "Cuidado de rotina para manter o resultado por mais tempo." },
-  { title: "Avaliação inicial", text: "Diagnóstico e plano de tratamento pensado para o seu caso." },
+  { title: "Consulta inicial", text: "Diagnóstico e plano de tratamento pensado para o seu caso." },
 ];
 
 export const ABOUT = {
@@ -106,7 +106,7 @@ export const FORM_TREATMENTS = [
   "Reabilitação oral",
   "Lentes e facetas",
   "Limpeza",
-  "Avaliação inicial",
+  "Consulta inicial",
   "Ainda não sei",
 ];
 
